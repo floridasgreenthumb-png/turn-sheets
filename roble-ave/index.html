@@ -826,7 +826,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="119.4"
             transform="rotate(-90 23 23)"></circle>
         </svg>
-        <div class="rt"><div class="n mono" id="ringN">0/42</div><div class="l">done</div></div>
+        <div class="rt"><div class="n mono" id="ringN">0/39</div><div class="l">done</div></div>
       </div>
     </div>
 
@@ -856,7 +856,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <div class="bar">
   <div class="bar-in">
-    <div class="lbl" id="barN">0 of 42</div>
+    <div class="lbl" id="barN">0 of 39</div>
     <div class="pb"><i id="barI" style="width:0%"></i></div>
     <div class="lbl" id="barPct">0%</div>
     <button class="up" id="toTop" aria-label="Back to top">
@@ -872,7 +872,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10v14l-2.5-1.5L10 17l-2.5-1.5L5 17zM8 7h4M8 10h4"/></svg>
     Receipts &amp; payout
   </button>
-  <div class="legal">Scope total $3,104.99 &middot; Progress Tampa &middot; project pr-329485 &middot; PO 00329536 &middot; outside work removed &middot; 42 tasks</div>
+  <div class="legal">Scope total $2,819.99 &middot; Progress Tampa &middot; project pr-329485 &middot; PO 00329536 &middot; outside work removed &middot; 39 tasks</div>
 </div>
 
 <script>
@@ -903,47 +903,44 @@ var ROOM_ORDER = ["Whole House","Living Room","Kitchen","Dining Room","Entrance"
 /* id, trade, name, rooms, note, qty, cost, photo# */
 var T = [
  [1, "env", "Replace mailbox", ["Front Elevation (Main)-01"], "Mailbox is damaged. Replace it. SUGGESTION: check the post is solid too, and match the neighbors' style (HOA home).", 1, 62.36, 1],
- [2, "common", "Pressure wash flat work, garage + trash bins", ["Left Elevation-01", "Front Elevation (Main)-01", "Back Elevation-01", "Garage-01", "Right Elevation-01", "Porch-01"], "Inspector: 'This is a man HOA home however we need pressure wash due to algae.' Driveway, walks, porch, garage floor and the trash bins. Do this BEFORE painting the front door (task 19).", 1, 150.0, 2],
- [3, "window", "Window balancer: window does not open", ["Bedroom-01"], "Window does not open. Replace the balancer so it opens, stays up and locks. SUGGESTION: read the size/code off the old balance before buying.", 1, 70.0, 3],
- [4, "window", "Window balancer: check it opens", ["Living Room-01"], "Inspector asked 'Does it open'. Replace the balancer so the window opens and stays up.", 1, 70.0, 4],
- [5, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Bedroom - Master-01"], "Damaged blind. Replace. Measure the inside of the frame first.", 1, 67.46, 5],
- [6, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Bedroom-02"], "Damaged blind. Replace. Measure first.", 1, 67.46, 6],
- [7, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Bedroom-01"], "Damaged blind. Replace. Measure first.", 1, 67.46, 7],
- [8, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Living Room-01"], "Damaged blind. Replace. Measure first.", 1, 67.46, 8],
- [9, "window", "Rescreen window screen", ["Bathroom - Master-01"], "Screen is torn. Rescreen the existing frame.", 1, 23.73, 9],
- [10, "plumb", "Custom plumbing: replace missing plastic piece", ["Bathroom - Master-01"], "Inspector: 'Plastic piece needed.' See the photo for which part (PO pays 10 x $1). SUGGESTION: take the old piece or a photo to the store to match it.", 10, 10.0, 10],
- [11, "appl", "Replace dishwasher, stainless 24 in", ["Kitchen-01"], "Replace the dishwasher. Remove the old unit.", 1, 75.0, 11],
- [12, "appl", "Replace refrigerator", ["Kitchen-01"], "Replace the refrigerator. Remove the old unit.", 1, 60.0, 12],
- [13, "appl", "Replace microwave light bulb", ["Kitchen-01"], "Microwave light is out. Replace the bulb.", 1, 8.47, 13],
- [14, "door", "Install closet door pulls (flush round 2-1/8 in, 2-pack)", ["Hallway-01"], "Pulls needed on the closet door.", 1, 6.56, 14],
- [15, "door", "Replace sliding glass door rollers", ["Living Room-01"], "Rollers are damaged. Replace them so the door glides. SUGGESTION: pull the door and take an old roller to match the size.", 1, 85.34, 15],
- [16, "door", "Install sliding glass door pin lock (chrome)", ["Living Room-01"], "Inspector: 'Doors open.' Install a pin lock so the slider locks.", 1, 18.83, 16],
- [17, "door", "Replace bifold/bypass door (door + install)", ["Kitchen-01"], "Door is damaged. Replace it. Measure the opening before buying.", 1, 147.14, 17],
- [18, "door", "Replace bifold/bypass door (door + install)", ["Closet-01"], "Door is damaged. Replace it. Measure the opening before buying.", 1, 147.14, 18],
- [19, "paint", "Paint exterior front door", ["Porch-01"], "Paint the door; it has blemishes beyond what pressure washing removes. Do it after the pressure wash (task 2).", 1, 55.0, 19],
- [20, "door", "Install interior door trim", ["Laundry Room-01"], "Door trim is damaged. Replace it, caulk and paint to match.", 1, 47.56, 20],
- [21, "door", "Bifold/bypass door repair kit: missing hardware", ["Bedroom-02"], "Hardware is missing. Install the repair kit so the doors glide and close.", 1, 34.3, 21],
- [22, "paint", "Patch and paint (door/shelving area)", ["Bedroom-02"], "Inspector: 'Patch and paint' (PO pays 10 x $1). See the photo for the spot.", 10, 10.0, 22],
- [23, "door", "Bifold/bypass door repair kit: parts needed", ["Kitchen-01"], "Parts needed. Install the repair kit.", 1, 34.3, 23],
- [24, "elec", "Install 2 outdoor coach wall lanterns (black, clear glass, 8.5 in)", ["Front Elevation (Main)-01"], "One is damaged and the other one needs to match, so replace BOTH with the same fixture.", 2, 62.12, 24],
- [25, "elec", "Move electrical box higher (splash zone)", ["Kitchen-01"], "Inspector: 'The box needs to be moved higher up. It is in a splash zone.' (PO pays 15 x $1). SUGGESTION: power off at the breaker first; if it is a counter outlet, make sure it ends up GFCI-protected.", 15, 15.0, 25],
- [26, "elec", "Replace damaged outlet or switch", ["Living Room-01"], "Damaged. Replace it and the cover plate.", 1, 11.36, 26],
- [27, "paint", "Whole house minor drywall repairs package", ["Kitchen-01", "Bedroom - Master-01", "Bedroom-01", "Closet-01", "Hallway-01", "Living Room-01", "Bathroom-01", "Entrance-01", "Bathroom - Master-01", "Laundry Room-01", "Bedroom-02"], "Inspector: 'Minor drywall package needed due to repairs to route home. This is the most cost-effective way.' Do the drywall BEFORE the Level 4 paint (task 28).", 1, 125.0, 27],
- [28, "paint", "Interior touch-up paint, Level 4 (whole house)", ["Kitchen-01", "Bedroom - Master-01", "Bedroom-01", "Closet-01", "Hallway-01", "Living Room-01", "Bathroom-01", "Entrance-01", "Bathroom - Master-01", "Laundry Room-01", "Bedroom-02"], "Inspector: 'Paint walls, doors, trim, baseboards. Home has multiple corner corner walls throughout including drywall repair.' Biggest task on the job ($1,000).", 1, 1000.0, 28],
- [29, "paint", "Touch-up paint with KILZ ($50 add)", ["Kitchen-01"], "Paint with KILZ (stain blocker) on the marked spot, then top coat.", 1, 50.0, 29],
- [30, "env", "Repair stucco cracks (5 sq ft)", ["Porch-01"], "Repair the cracks in the stucco, then paint to match.", 5, 30.0, 30],
- [31, "env", "Replace aluminum downspout elbow", ["Back Elevation-01"], "Inspector: 'One is needed to extend out.' Add an elbow so the water goes away from the house.", 1, 7.88, 31],
- [32, "env", "Re-secure siding (drill it in)", ["Back Elevation-01"], "Inspector: 'This is not correctly secured. It will need to be drilled in.' (PO pays 50 x $1).", 50, 50.0, 32],
- [33, "env", "Replace white galvanized steel gutter downspout", ["Back Elevation-01"], "Downspout is damaged. Replace it.", 1, 30.33, 33],
- [34, "env", "Replace aluminum downspout elbow", ["Left Elevation-01"], "Current elbow is damaged. Replace it.", 1, 7.88, 34],
- [35, "env", "Clean gutters (whole house)", ["Left Elevation-01", "Front Elevation (Main)-01", "Back Elevation-01", "Right Elevation-01"], "Gutters are clogged. Clean them out and flush the downspouts.", 1, 125.0, 35],
- [36, "hvac", "Replace HVAC filter (fiberglass)", ["Living Room-01"], "Filter needed. Read the size off the old filter.", 1, 7.92, 36],
- [37, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom-02"], "Filter needed. Read the size off the old filter.", 1, 7.92, 37],
- [38, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom - Master-01"], "Filter needed. Read the size off the old filter.", 1, 7.92, 38],
- [39, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom-01"], "Filter needed. Read the size off the old filter.", 1, 7.92, 39],
- [40, "floor", "Install rubber floor transition/reducer (15 ft)", ["Living Room-01"], "Transitions are damaged; 15 linear ft. Replace them.", 15, 63.0, 40],
- [41, "paint", "Paint cabinet base shelf", ["Bathroom - Master-01"], "Paint the base shelf of the vanity cabinet.", 1, 20.0, 41],
- [42, "cab", "Replace cabinet door or drawer", ["Kitchen-01"], "Damaged. Replace the cabinet door/drawer front and match the others. SUGGESTION: measure it and note the hinge type before ordering.", 1, 90.17, 42]
+ [2, "window", "Window balancer: window does not open", ["Bedroom-01"], "Window does not open. Replace the balancer so it opens, stays up and locks. SUGGESTION: read the size/code off the old balance before buying.", 1, 70.0, 2],
+ [3, "window", "Window balancer: check it opens", ["Living Room-01"], "Inspector asked 'Does it open'. Replace the balancer so the window opens and stays up.", 1, 70.0, 3],
+ [4, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Bedroom - Master-01"], "Damaged blind. Replace. Measure the inside of the frame first.", 1, 67.46, 4],
+ [5, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Bedroom-02"], "Damaged blind. Replace. Measure first.", 1, 67.46, 5],
+ [6, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Bedroom-01"], "Damaged blind. Replace. Measure first.", 1, 67.46, 6],
+ [7, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Living Room-01"], "Damaged blind. Replace. Measure first.", 1, 67.46, 7],
+ [8, "window", "Rescreen window screen", ["Bathroom - Master-01"], "Screen is torn. Rescreen the existing frame.", 1, 23.73, 8],
+ [9, "plumb", "Custom plumbing: replace missing plastic piece", ["Bathroom - Master-01"], "Inspector: 'Plastic piece needed.' See the photo for which part (PO pays 10 x $1). SUGGESTION: take the old piece or a photo to the store to match it.", 10, 10.0, 9],
+ [10, "appl", "Replace microwave light bulb", ["Kitchen-01"], "Microwave light is out. Replace the bulb.", 1, 8.47, 10],
+ [11, "door", "Install closet door pulls (flush round 2-1/8 in, 2-pack)", ["Hallway-01"], "Pulls needed on the closet door.", 1, 6.56, 11],
+ [12, "door", "Replace sliding glass door rollers", ["Living Room-01"], "Rollers are damaged. Replace them so the door glides. SUGGESTION: pull the door and take an old roller to match the size.", 1, 85.34, 12],
+ [13, "door", "Install sliding glass door pin lock (chrome)", ["Living Room-01"], "Inspector: 'Doors open.' Install a pin lock so the slider locks.", 1, 18.83, 13],
+ [14, "door", "Replace bifold/bypass door (door + install)", ["Kitchen-01"], "Door is damaged. Replace it. Measure the opening before buying.", 1, 147.14, 14],
+ [15, "door", "Replace bifold/bypass door (door + install)", ["Closet-01"], "Door is damaged. Replace it. Measure the opening before buying.", 1, 147.14, 15],
+ [16, "paint", "Paint exterior front door", ["Porch-01"], "Paint the door; it has blemishes beyond what pressure washing removes. The outside crew is pressure washing; paint after that if you can.", 1, 55.0, 16],
+ [17, "door", "Install interior door trim", ["Laundry Room-01"], "Door trim is damaged. Replace it, caulk and paint to match.", 1, 47.56, 17],
+ [18, "door", "Bifold/bypass door repair kit: missing hardware", ["Bedroom-02"], "Hardware is missing. Install the repair kit so the doors glide and close.", 1, 34.3, 18],
+ [19, "paint", "Patch and paint (door/shelving area)", ["Bedroom-02"], "Inspector: 'Patch and paint' (PO pays 10 x $1). See the photo for the spot.", 10, 10.0, 19],
+ [20, "door", "Bifold/bypass door repair kit: parts needed", ["Kitchen-01"], "Parts needed. Install the repair kit.", 1, 34.3, 20],
+ [21, "elec", "Install 2 outdoor coach wall lanterns (black, clear glass, 8.5 in)", ["Front Elevation (Main)-01"], "One is damaged and the other one needs to match, so replace BOTH with the same fixture.", 2, 62.12, 21],
+ [22, "elec", "Move electrical box higher (splash zone)", ["Kitchen-01"], "Inspector: 'The box needs to be moved higher up. It is in a splash zone.' (PO pays 15 x $1). SUGGESTION: power off at the breaker first; if it is a counter outlet, make sure it ends up GFCI-protected.", 15, 15.0, 22],
+ [23, "elec", "Replace damaged outlet or switch", ["Living Room-01"], "Damaged. Replace it and the cover plate.", 1, 11.36, 23],
+ [24, "paint", "Whole house minor drywall repairs package", ["Kitchen-01", "Bedroom - Master-01", "Bedroom-01", "Closet-01", "Hallway-01", "Living Room-01", "Bathroom-01", "Entrance-01", "Bathroom - Master-01", "Laundry Room-01", "Bedroom-02"], "Inspector: 'Minor drywall package needed due to repairs to route home. This is the most cost-effective way.' Do the drywall BEFORE the Level 4 paint.", 1, 125.0, 24],
+ [25, "paint", "Interior touch-up paint, Level 4 (whole house)", ["Kitchen-01", "Bedroom - Master-01", "Bedroom-01", "Closet-01", "Hallway-01", "Living Room-01", "Bathroom-01", "Entrance-01", "Bathroom - Master-01", "Laundry Room-01", "Bedroom-02"], "Inspector: 'Paint walls, doors, trim, baseboards. Home has multiple corner corner walls throughout including drywall repair.' Biggest task on the job ($1,000).", 1, 1000.0, 25],
+ [26, "paint", "Touch-up paint with KILZ ($50 add)", ["Kitchen-01"], "Paint with KILZ (stain blocker) on the marked spot, then top coat.", 1, 50.0, 26],
+ [27, "env", "Repair stucco cracks (5 sq ft)", ["Porch-01"], "Repair the cracks in the stucco, then paint to match.", 5, 30.0, 27],
+ [28, "env", "Replace aluminum downspout elbow", ["Back Elevation-01"], "Inspector: 'One is needed to extend out.' Add an elbow so the water goes away from the house.", 1, 7.88, 28],
+ [29, "env", "Re-secure siding (drill it in)", ["Back Elevation-01"], "Inspector: 'This is not correctly secured. It will need to be drilled in.' (PO pays 50 x $1).", 50, 50.0, 29],
+ [30, "env", "Replace white galvanized steel gutter downspout", ["Back Elevation-01"], "Downspout is damaged. Replace it.", 1, 30.33, 30],
+ [31, "env", "Replace aluminum downspout elbow", ["Left Elevation-01"], "Current elbow is damaged. Replace it.", 1, 7.88, 31],
+ [32, "env", "Clean gutters (whole house)", ["Left Elevation-01", "Front Elevation (Main)-01", "Back Elevation-01", "Right Elevation-01"], "Gutters are clogged. Clean them out and flush the downspouts.", 1, 125.0, 32],
+ [33, "hvac", "Replace HVAC filter (fiberglass)", ["Living Room-01"], "Filter needed. Read the size off the old filter.", 1, 7.92, 33],
+ [34, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom-02"], "Filter needed. Read the size off the old filter.", 1, 7.92, 34],
+ [35, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom - Master-01"], "Filter needed. Read the size off the old filter.", 1, 7.92, 35],
+ [36, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom-01"], "Filter needed. Read the size off the old filter.", 1, 7.92, 36],
+ [37, "floor", "Install rubber floor transition/reducer (15 ft)", ["Living Room-01"], "Transitions are damaged; 15 linear ft. Replace them.", 15, 63.0, 37],
+ [38, "paint", "Paint cabinet base shelf", ["Bathroom - Master-01"], "Paint the base shelf of the vanity cabinet.", 1, 20.0, 38],
+ [39, "cab", "Replace cabinet door or drawer", ["Kitchen-01"], "Damaged. Replace the cabinet door/drawer front and match the others. SUGGESTION: measure it and note the hinge type before ordering.", 1, 90.17, 39]
 ].map(function(r){return {id:r[0],trade:r[1],name:r[2],rooms:r[3],note:r[4],qty:r[5],cost:r[6],ph:r[7]};});
 
 /* per-scope details printed onto the change order form — set these for each new scope */
@@ -953,7 +950,7 @@ var JOB = {
   zip: "34608",
   cityLine: "Spring Hill FL 34608",
   turn: "WO 5152334",
-  scopeTotal: 3104.99,
+  scopeTotal: 2819.99,
   sendTo: "floridasgreenthumb@gmail.com",
   contacts: [["PO contact", "Construction Reqs", "", "construction_requisitions@rentprogress.com"]]
 };
@@ -989,27 +986,25 @@ var STORE_ORDER = ["hd","az","ot"];
 /* materials — id, store, name, qty, search query, tasks it covers, caution */
 var MATS = [
  ["m1", "hd", "Mailbox (match HOA style)", 1, "mailbox", [1], "Check the HOA style first."],
- ["m2", "hd", "Window balance (match old one)", 2, "window balance", [3, 4], "Size/code is stamped on the old balance."],
- ["m3", "hd", "Faux wood blinds, cordless 2 in, up to 40 in wide", 4, "cordless faux wood blinds 2 inch", [5, 6, 7, 8], "Measure each window."],
- ["m4", "hd", "Screen repair kit / screen roll", 1, "window screen rescreen kit", [9], ""],
- ["m5", "hd", "Dishwasher, stainless 24 in", 1, "24 inch stainless dishwasher", [11], "Progress may supply the unit; ask Steve before buying."],
- ["m6", "hd", "Refrigerator", 1, "refrigerator", [12], "Progress may supply the unit; ask Steve before buying."],
- ["m7", "hd", "Microwave light bulb", 1, "microwave light bulb", [13], "Check the bulb type in the old one."],
- ["m8", "hd", "Closet door pulls, flush round 2-1/8 in, 2-pack", 1, "flush round closet door pull 2-1/8", [14], ""],
- ["m9", "hd", "Sliding glass door rollers", 1, "sliding glass door rollers", [15], "Take an old roller to match."],
- ["m10", "hd", "Sliding glass door pin lock, chrome", 1, "sliding glass door pin lock", [16], ""],
- ["m11", "hd", "Bifold/bypass closet doors", 2, "bifold closet door", [17, 18], "Measure both openings."],
- ["m12", "hd", "Exterior door paint", 1, "exterior door paint", [19], "Match the current color."],
- ["m13", "hd", "Door casing trim", 1, "door casing trim", [20], ""],
- ["m14", "hd", "Bifold/bypass door repair kits", 2, "bifold door hardware kit", [21, 23], ""],
- ["m15", "hd", "Outdoor coach wall lanterns, black, clear glass, 8.5 in", 2, "black outdoor coach wall lantern clear glass", [24], "Buy 2 that match."],
- ["m16", "hd", "Outlet/switch + cover plate", 1, "outlet cover plate", [26], ""],
- ["m17", "hd", "KILZ stain-blocking primer", 1, "kilz primer", [29], ""],
- ["m18", "hd", "Stucco patch", 1, "stucco patch", [30], ""],
- ["m19", "hd", "Aluminum downspout elbows", 2, "aluminum downspout elbow", [31, 34], ""],
- ["m20", "hd", "White galvanized steel downspout", 1, "white downspout", [33], ""],
- ["m21", "hd", "HVAC filters, fiberglass (sizes off old filters)", 4, "fiberglass air filter", [36, 37, 38, 39], "Read each size off the old filter."],
- ["m22", "hd", "Rubber floor transition/reducer", 15, "rubber floor reducer transition strip", [40], "15 linear ft."]
+ ["m2", "hd", "Window balance (match old one)", 2, "window balance", [2, 3], "Size/code is stamped on the old balance."],
+ ["m3", "hd", "Faux wood blinds, cordless 2 in, up to 40 in wide", 4, "cordless faux wood blinds 2 inch", [4, 5, 6, 7], "Measure each window."],
+ ["m4", "hd", "Screen repair kit / screen roll", 1, "window screen rescreen kit", [8], ""],
+ ["m5", "hd", "Microwave light bulb", 1, "microwave light bulb", [10], "Check the bulb type in the old one."],
+ ["m6", "hd", "Closet door pulls, flush round 2-1/8 in, 2-pack", 1, "flush round closet door pull 2-1/8", [11], ""],
+ ["m7", "hd", "Sliding glass door rollers", 1, "sliding glass door rollers", [12], "Take an old roller to match."],
+ ["m8", "hd", "Sliding glass door pin lock, chrome", 1, "sliding glass door pin lock", [13], ""],
+ ["m9", "hd", "Bifold/bypass closet doors", 2, "bifold closet door", [14, 15], "Measure both openings."],
+ ["m10", "hd", "Exterior door paint", 1, "exterior door paint", [16], "Match the current color."],
+ ["m11", "hd", "Door casing trim", 1, "door casing trim", [17], ""],
+ ["m12", "hd", "Bifold/bypass door repair kits", 2, "bifold door hardware kit", [18, 20], ""],
+ ["m13", "hd", "Outdoor coach wall lanterns, black, clear glass, 8.5 in", 2, "black outdoor coach wall lantern clear glass", [21], "Buy 2 that match."],
+ ["m14", "hd", "Outlet/switch + cover plate", 1, "outlet cover plate", [23], ""],
+ ["m15", "hd", "KILZ stain-blocking primer", 1, "kilz primer", [26], ""],
+ ["m16", "hd", "Stucco patch", 1, "stucco patch", [27], ""],
+ ["m17", "hd", "Aluminum downspout elbows", 2, "aluminum downspout elbow", [28, 31], ""],
+ ["m18", "hd", "White galvanized steel downspout", 1, "white downspout", [30], ""],
+ ["m19", "hd", "HVAC filters, fiberglass (sizes off old filters)", 4, "fiberglass air filter", [33, 34, 35, 36], "Read each size off the old filter."],
+ ["m20", "hd", "Rubber floor transition/reducer", 15, "rubber floor reducer transition strip", [37], "15 linear ft."]
 ].map(function(r){return {id:r[0],store:r[1],name:r[2],qty:r[3],q:r[4],tasks:r[5],caution:r[6]};});
 
 /* a material is "settled" once every task that needs it is checked off */
@@ -2747,7 +2742,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261202-213613";          // stamped in at publish time
+  var CAM_BUILD = "20261202-220951";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){
