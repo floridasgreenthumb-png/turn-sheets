@@ -803,7 +803,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="119.4"
             transform="rotate(-90 23 23)"></circle>
         </svg>
-        <div class="rt"><div class="n mono" id="ringN">0/39</div><div class="l">done</div></div>
+        <div class="rt"><div class="n mono" id="ringN">0/41</div><div class="l">done</div></div>
       </div>
     </div>
 
@@ -833,7 +833,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <div class="bar">
   <div class="bar-in">
-    <div class="lbl" id="barN">0 of 39</div>
+    <div class="lbl" id="barN">0 of 41</div>
     <div class="pb"><i id="barI" style="width:0%"></i></div>
     <div class="lbl" id="barPct">0%</div>
     <button class="up" id="toTop" aria-label="Back to top">
@@ -849,7 +849,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10v14l-2.5-1.5L10 17l-2.5-1.5L5 17zM8 7h4M8 10h4"/></svg>
     Receipts &amp; payout
   </button>
-  <div class="legal">Progress Tampa &middot; project pr-329485 &middot; PO 00329536 &middot; outside work removed &middot; 39 tasks</div>
+  <div class="legal">Progress Tampa &middot; project pr-329485 &middot; PO 00329536 &middot; outside work removed &middot; 41 tasks</div>
 </div>
 
 <script>
@@ -910,14 +910,16 @@ var T = [
  [29, "env", "Re-secure siding (drill it in)", ["Back Elevation-01"], "Inspector: 'This is not correctly secured. It will need to be drilled in.' (PO pays 50 x ).", 50, 0, 29],
  [30, "env", "Replace white galvanized steel gutter downspout", ["Back Elevation-01"], "Downspout is damaged. Replace it.", 1, 0, 30],
  [31, "env", "Replace aluminum downspout elbow", ["Left Elevation-01"], "Current elbow is damaged. Replace it.", 1, 0, 31],
- [32, "env", "Clean gutters (whole house)", ["Left Elevation-01", "Front Elevation (Main)-01", "Back Elevation-01", "Right Elevation-01"], "Gutters are clogged. Clean them out and flush the downspouts.", 1, 0, 32],
  [33, "hvac", "Replace HVAC filter (fiberglass)", ["Living Room-01"], "Filter needed. Read the size off the old filter.", 1, 0, 33],
  [34, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom-02"], "Filter needed. Read the size off the old filter.", 1, 0, 34],
  [35, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom - Master-01"], "Filter needed. Read the size off the old filter.", 1, 0, 35],
  [36, "hvac", "Replace HVAC filter (fiberglass)", ["Bedroom-01"], "Filter needed. Read the size off the old filter.", 1, 0, 36],
  [37, "floor", "Install rubber floor transition/reducer (15 ft)", ["Living Room-01"], "Transitions are damaged; 15 linear ft. Replace them.", 15, 0, 37],
  [38, "paint", "Paint cabinet base shelf", ["Bathroom - Master-01"], "Paint the base shelf of the vanity cabinet.", 1, 0, 38],
- [39, "cab", "Replace cabinet door or drawer", ["Kitchen-01"], "Damaged. Replace the cabinet door/drawer front and match the others. SUGGESTION: measure it and note the hinge type before ordering.", 1, 0, 39]
+ [39, "cab", "Replace cabinet door or drawer", ["Kitchen-01"], "Damaged. Replace the cabinet door/drawer front and match the others. SUGGESTION: measure it and note the hinge type before ordering.", 1, 0, 39],
+ [40, "elec", "Install 1 more outdoor coach wall lantern at the patio (black, clear glass, 8.5 in)", ["Patio"], "Added on the revised PO. Inspector: 'Patio light.' Put up the same black coach lantern as the 2 in front so they all match. SUGGESTION: buy all 3 lanterns together (see Materials); power off at the breaker first and seal the top and sides of the fixture with clear exterior caulk.", 1, 0, 0],
+ [41, "cab", "Install trim piece to cover the gap between cabinet and wall", [], "Added on the revised PO. Inspector: 'Install trim piece to cover void at cabinet between cabinet and wall, paint to match.' The report doesn't say which cabinet, so check the kitchen cabinets and the bathroom vanities for the gap. SUGGESTION: a thin scribe molding or quarter round, glued and brad-nailed, then caulk the edges and paint to match the cabinet.", 1, 0, 0],
+ [42, "paint", "Whole house MAJOR drywall repairs package (on top of the minor package)", ["Kitchen-01", "Bedroom - Master-01", "Bedroom-01", "Closet-01", "Hallway-01", "Living Room-01", "Bathroom-01", "Entrance-01", "Bathroom - Master-01", "Laundry Room-01", "Bedroom-02"], "Added on the revised PO. Inspector: 'Additional funds for drywall due to amount of damage.' This is extra money for the bigger drywall damage, on top of the minor drywall package. Do the drywall BEFORE the Level 4 paint. SUGGESTION: cut out the badly damaged spots and patch with new drywall, then tape, mud and sand smooth so nothing shows through the paint.", 1, 0, 0]
 ].map(function(r){return {id:r[0],trade:r[1],name:r[2],rooms:r[3],note:r[4],qty:r[5],cost:r[6],ph:r[7]};});
 
 /* per-scope details printed onto the change order form — set these for each new scope */
@@ -974,14 +976,16 @@ var MATS = [
  ["m10", "hd", "Exterior door paint", 1, "exterior door paint", [16], "Match the current color."],
  ["m11", "hd", "Door casing trim", 1, "door casing trim", [17], ""],
  ["m12", "hd", "Bifold/bypass door repair kits", 2, "bifold door hardware kit", [18, 20], ""],
- ["m13", "hd", "Outdoor coach wall lanterns, black, clear glass, 8.5 in", 2, "black outdoor coach wall lantern clear glass", [21], "Buy 2 that match."],
+ ["m13", "hd", "Outdoor coach wall lanterns, black, clear glass, 8.5 in (3: 2 front + 1 patio)", 3, "black outdoor coach wall lantern clear glass", [21, 40], "Buy 3 that match (2 front + 1 patio). If you already bought 2, get 1 more of the same one."],
  ["m14", "hd", "Outlet/switch + cover plate", 1, "outlet cover plate", [23], ""],
  ["m15", "hd", "KILZ stain-blocking primer", 1, "kilz primer", [26], ""],
  ["m16", "hd", "Stucco patch", 1, "stucco patch", [27], ""],
  ["m17", "hd", "Aluminum downspout elbows", 2, "aluminum downspout elbow", [28, 31], ""],
  ["m18", "hd", "White galvanized steel downspout", 1, "white downspout", [30], ""],
  ["m19", "hd", "HVAC filters, fiberglass (sizes off old filters)", 4, "fiberglass air filter", [33, 34, 35, 36], "Read each size off the old filter."],
- ["m20", "hd", "Rubber floor transition/reducer", 15, "rubber floor reducer transition strip", [37], "15 linear ft."]
+ ["m20", "hd", "Rubber floor transition/reducer", 15, "rubber floor reducer transition strip", [37], "15 linear ft."],
+ ["m21", "hd", "Scribe molding or quarter round + paintable caulk", 1, "scribe molding", [41], "To cover the gap between the cabinet and the wall."],
+ ["m22", "hd", "Drywall patch supplies (drywall sheet, joint compound, mesh tape)", 1, "drywall joint compound", [42], "For the major drywall repairs."]
 ].map(function(r){return {id:r[0],store:r[1],name:r[2],qty:r[3],q:r[4],tasks:r[5],caution:r[6]};});
 
 /* a material is "settled" once every task that needs it is checked off */
@@ -2719,7 +2723,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261202-220952";          // stamped in at publish time
+  var CAM_BUILD = "20261207-135113";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){
