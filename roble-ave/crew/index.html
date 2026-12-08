@@ -803,7 +803,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="119.4"
             transform="rotate(-90 23 23)"></circle>
         </svg>
-        <div class="rt"><div class="n mono" id="ringN">0/41</div><div class="l">done</div></div>
+        <div class="rt"><div class="n mono" id="ringN">0/40</div><div class="l">done</div></div>
       </div>
     </div>
 
@@ -833,7 +833,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <div class="bar">
   <div class="bar-in">
-    <div class="lbl" id="barN">0 of 41</div>
+    <div class="lbl" id="barN">0 of 40</div>
     <div class="pb"><i id="barI" style="width:0%"></i></div>
     <div class="lbl" id="barPct">0%</div>
     <button class="up" id="toTop" aria-label="Back to top">
@@ -849,7 +849,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10v14l-2.5-1.5L10 17l-2.5-1.5L5 17zM8 7h4M8 10h4"/></svg>
     Receipts &amp; payout
   </button>
-  <div class="legal">Progress Tampa &middot; project pr-329485 &middot; PO 00329536 &middot; outside work removed &middot; 41 tasks</div>
+  <div class="legal">Progress Tampa &middot; project pr-329485 &middot; PO 00329536 &middot; outside work removed &middot; 40 tasks</div>
 </div>
 
 <script>
@@ -888,7 +888,6 @@ var T = [
  [7, "window", "Install faux wood blind, cordless 2 in (up to 40 in wide)", ["Living Room-01"], "Damaged blind. Replace. Measure first.", 1, 0, 7],
  [8, "window", "Rescreen window screen", ["Bathroom - Master-01"], "Screen is torn. Rescreen the existing frame.", 1, 0, 8],
  [9, "plumb", "Custom plumbing: replace missing plastic piece", ["Bathroom - Master-01"], "Inspector: 'Plastic piece needed.' See the photo for which part (PO pays 10 x ). SUGGESTION: take the old piece or a photo to the store to match it.", 10, 0, 9],
- [10, "appl", "Replace microwave light bulb", ["Kitchen-01"], "Microwave light is out. Replace the bulb.", 1, 0, 10],
  [11, "door", "Install closet door pulls (flush round 2-1/8 in, 2-pack)", ["Hallway-01"], "Pulls needed on the closet door.", 1, 0, 11],
  [12, "door", "Replace sliding glass door rollers", ["Living Room-01"], "Rollers are damaged. Replace them so the door glides. SUGGESTION: pull the door and take an old roller to match the size.", 1, 0, 12],
  [13, "door", "Install sliding glass door pin lock (chrome)", ["Living Room-01"], "Inspector: 'Doors open.' Install a pin lock so the slider locks.", 1, 0, 13],
@@ -968,7 +967,6 @@ var MATS = [
  ["m2", "hd", "Window balance (match old one)", 2, "window balance", [2, 3], "Size/code is stamped on the old balance."],
  ["m3", "hd", "Faux wood blinds, cordless 2 in, up to 40 in wide", 4, "cordless faux wood blinds 2 inch", [4, 5, 6, 7], "Measure each window."],
  ["m4", "hd", "Screen repair kit / screen roll", 1, "window screen rescreen kit", [8], ""],
- ["m5", "hd", "Microwave light bulb", 1, "microwave light bulb", [10], "Check the bulb type in the old one."],
  ["m6", "hd", "Closet door pulls, flush round 2-1/8 in, 2-pack", 1, "flush round closet door pull 2-1/8", [11], ""],
  ["m7", "hd", "Sliding glass door rollers", 1, "sliding glass door rollers", [12], "Take an old roller to match."],
  ["m8", "hd", "Sliding glass door pin lock, chrome", 1, "sliding glass door pin lock", [13], ""],
@@ -2723,7 +2721,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261207-135113";          // stamped in at publish time
+  var CAM_BUILD = "20261208-223140";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){
