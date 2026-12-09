@@ -517,6 +517,12 @@ function checkSessVer(){
   }).catch(function(){});
 }
 document.addEventListener("visibilitychange", function(){ if(!document.hidden) checkSessVer(); });
+/* The backend keys live progress by the turn id with spaces/punctuation stripped
+   (Code.gs turnId), e.g. "WO 5152334" -> "WO5152334". Look up both forms. */
+function scopeLive(j, turn){
+  if(!j || !j.scopes) return null;
+  return j.scopes[turn] || j.scopes[String(turn || "").replace(/[^0-9A-Za-z-]/g, "").slice(0, 40)] || null;
+}
 function poll(){
   checkSessVer();
   if(!HUB.backendUrl) return;
@@ -525,7 +531,7 @@ function poll(){
       if(!j || !j.ok) return;
       var moved = false;
       SCOPES.forEach(function(s){
-        var d = (j.scopes && j.scopes[s.turn]) || null;
+        var d = scopeLive(j, s.turn);
         if(!d){                                   // backend skipped this scope this cycle —
           if(!PROG[s.turn]) PROG[s.turn] = seedProg(s);   // don't flash back to 0; keep the last known numbers
           return;
@@ -776,7 +782,7 @@ function openPayouts(){
   // the background poll, which may not have answered yet when the panel opens.
   hubApi("summary").then(function(j){
     if(j && j.ok) SCOPES.forEach(function(s){
-      var d = j.scopes && j.scopes[s.turn];
+      var d = scopeLive(j, s.turn);
       if(!s.completed && d && d.completedAt){
         s.completed = true;
         if(!s.completedDate){ try{ s.completedDate = new Date(d.completedAt*1000).toLocaleDateString("en-CA",{timeZone:"America/New_York"}); }catch(e){} }
@@ -928,7 +934,7 @@ function openOwner(){
   owEl.addEventListener("click", function(e){ if(e.target === owEl || e.target.closest('[data-ow="close"]')) closeOwner(); });
   hubApi("summary").then(function(j){
     if(j && j.ok) SCOPES.forEach(function(s){
-      var d = j.scopes && j.scopes[s.turn];
+      var d = scopeLive(j, s.turn);
       if(!s.completed && d && d.completedAt){
         s.completed = true;
         if(!s.completedDate){ try{ s.completedDate = new Date(d.completedAt*1000).toLocaleDateString("en-CA",{timeZone:"America/New_York"}); }catch(e){} }
