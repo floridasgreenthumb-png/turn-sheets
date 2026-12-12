@@ -826,7 +826,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
             stroke-linecap="round" stroke-dasharray="119.4" stroke-dashoffset="119.4"
             transform="rotate(-90 23 23)"></circle>
         </svg>
-        <div class="rt"><div class="n mono" id="ringN">0/14</div><div class="l">done</div></div>
+        <div class="rt"><div class="n mono" id="ringN">0/12</div><div class="l">done</div></div>
       </div>
     </div>
 
@@ -856,7 +856,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <div class="bar">
   <div class="bar-in">
-    <div class="lbl" id="barN">0 of 14</div>
+    <div class="lbl" id="barN">0 of 12</div>
     <div class="pb"><i id="barI" style="width:0%"></i></div>
     <div class="lbl" id="barPct">0%</div>
     <button class="up" id="toTop" aria-label="Back to top">
@@ -872,7 +872,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10v14l-2.5-1.5L10 17l-2.5-1.5L5 17zM8 7h4M8 10h4"/></svg>
     Receipts &amp; payout
   </button>
-  <div class="legal">Scope total $532.74 &middot; project pr-340166 &middot; PO 00336339 &middot; outside work removed &middot; 14 tasks</div>
+  <div class="legal">Scope total $509.80 &middot; project pr-340166 &middot; PO 00336339 &middot; outside work removed &middot; 12 tasks</div>
 </div>
 
 <script>
@@ -906,16 +906,14 @@ var T = [
  [2, "elec", "Replace vanity light (3-light, brushed nickel)", ["Bathroom-01"], "Excessive damage/rust. Install a new 3-light brushed nickel vanity light with shades.", 1, 81.9, 2],
  [3, "elec", "Replace cracked outlet", ["Bedroom-01"], "Cracked outlet. Replace to match.", 1, 11.36, 3],
  [4, "elec", "Replace bath exhaust fan (50 CFM)", ["Bathroom - Master-01"], "Sounds like a chainsaw. Install a new 50 CFM exhaust fan.", 1, 48.31, 4],
- [5, "door", "Replace fence pickets (2) + bracket", ["Right Elevation-01"], "Damaged pickets and bracket. Replace 2 stockade pickets, haul off the old material.", 1, 12.94, 5],
- [6, "env", "Grind down raised concrete (trip hazard)", ["Front Elevation (Main)-01"], "Still a tripping hazard. Grind it down more.", 1, 29.4, 6],
- [7, "env", "Repair driveway cracks", ["Front Elevation (Main)-01"], "Multiple cracks on the driveway are a trip hazard. Fill/repair.", 1, 67.51, 7],
- [8, "door", "Remove door chain lock + patch", ["Kitchen-01"], "Remove the chain lock and patch the holes.", 1, 5.0, 8],
- [9, "door", "Cut off gate lock", ["Left Elevation-01"], "Gate lock needs to be cut, no key to open it.", 1, 10.0, 9],
- [10, "plumb", "Replace water heater shut-off / rusted connection", ["Garage-01"], "The connection to the expansion tank is rusted. Install a new water heater shut-off valve and replace the rusted fitting.", 1, 45.47, 10],
- [11, "plumb", "Remove soap dispenser + cap hole", ["Kitchen-01"], "Remove the soap dispenser and cap the hole.", 1, 11.54, 11],
- [12, "plumb", "Replace leaking hose bib", ["Left Elevation-01"], "Hose bib leaks. Replace it.", 1, 44.49, 12],
- [13, "hvac", "Replace HVAC air filter", ["Hallway-01"], "Filter needed. Check the size on the old filter.", 1, 7.92, 13],
- [14, "appl", "Fix range burner (front right)", ["Kitchen-01"], "Front right burner doesn't turn on. Repair/replace the heating element. SUGGESTION: get the range model number before ordering.", 1, 75.0, 14]
+ [5, "env", "Grind down raised concrete (trip hazard)", ["Front Elevation (Main)-01"], "Still a tripping hazard. Grind it down more.", 1, 29.4, 5],
+ [6, "env", "Repair driveway cracks", ["Front Elevation (Main)-01"], "Multiple cracks on the driveway are a trip hazard. Fill/repair.", 1, 67.51, 6],
+ [7, "door", "Remove door chain lock + patch", ["Kitchen-01"], "Remove the chain lock and patch the holes.", 1, 5.0, 7],
+ [8, "plumb", "Replace water heater shut-off / rusted connection", ["Garage-01"], "The connection to the expansion tank is rusted. Install a new water heater shut-off valve and replace the rusted fitting.", 1, 45.47, 8],
+ [9, "plumb", "Remove soap dispenser + cap hole", ["Kitchen-01"], "Remove the soap dispenser and cap the hole.", 1, 11.54, 9],
+ [10, "plumb", "Replace leaking hose bib", ["Left Elevation-01"], "Hose bib leaks. Replace it.", 1, 44.49, 10],
+ [11, "hvac", "Replace HVAC air filter", ["Hallway-01"], "Filter needed. Check the size on the old filter.", 1, 7.92, 11],
+ [12, "appl", "Fix range burner (front right)", ["Kitchen-01"], "Front right burner doesn't turn on. Repair/replace the heating element. SUGGESTION: get the range model number before ordering.", 1, 75.0, 12]
 ].map(function(r){return {id:r[0],trade:r[1],name:r[2],rooms:r[3],note:r[4],qty:r[5],cost:r[6],ph:r[7]};});
 
 /* per-scope details printed onto the change order form — set these for each new scope */
@@ -925,7 +923,7 @@ var JOB = {
   zip: "33578",
   cityLine: "Riverview FL 33578",
   turn: "WO 5168721",
-  scopeTotal: 532.74,
+  scopeTotal: 509.8,
   sendTo: "floridasgreenthumb@gmail.com"
 };
 /* Progress contacts: JOB.contacts = [[role, name, phone, email], ...] from the spec */
@@ -962,12 +960,11 @@ var MATS = [
  ["m1", "hd", "3-light brushed nickel vanity lights (2)", 2, "3 light brushed nickel vanity light", [1, 2], ""],
  ["m2", "hd", "50 CFM bath exhaust fan", 1, "50 cfm bathroom exhaust fan", [4], "Check housing size."],
  ["m3", "hd", "Outlet + cover", 1, "duplex outlet", [3], ""],
- ["m4", "hd", "Stockade fence pickets (2)", 2, "stockade fence picket", [5], ""],
- ["m5", "hd", "Concrete crack filler", 1, "concrete crack repair", [7], ""],
- ["m6", "hd", "Water heater shut-off valve + fittings", 1, "water heater shut off valve", [10], ""],
- ["m7", "hd", "Sink hole cover", 1, "sink hole cover", [11], ""],
- ["m8", "hd", "Hose bib", 1, "outdoor hose bib", [12], ""],
- ["m9", "az", "Range burner element (match model #)", 1, "range radiant surface element", [14], "Get the model number first."]
+ ["m4", "hd", "Concrete crack filler", 1, "concrete crack repair", [6], ""],
+ ["m5", "hd", "Water heater shut-off valve + fittings", 1, "water heater shut off valve", [8], ""],
+ ["m6", "hd", "Sink hole cover", 1, "sink hole cover", [9], ""],
+ ["m7", "hd", "Hose bib", 1, "outdoor hose bib", [10], ""],
+ ["m8", "az", "Range burner element (match model #)", 1, "range radiant surface element", [12], "Get the model number first."]
 ].map(function(r){return {id:r[0],store:r[1],name:r[2],qty:r[3],q:r[4],tasks:r[5],caution:r[6]};});
 
 /* a material is "settled" once every task that needs it is checked off */
@@ -2705,7 +2702,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261212-225956";          // stamped in at publish time
+  var CAM_BUILD = "20261212-230326";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){
