@@ -791,7 +791,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div class="head">
       <div class="addr">
         <a class="addr-link" id="mapsLink" target="_blank" rel="noopener" aria-label="Open in Google Maps and navigate"><h1>7653 Merchantville Cir</h1><span class="addr-go"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.3 6-10a6 6 0 1 0-12 0c0 4.7 6 10 6 10z"/><circle cx="10" cy="8" r="2.2"/></svg>Navigate</span></a>
-        <div class="sub">Zephyrhills, FL 33540 &middot; American Homes 4 Rent &middot; open with the AMH app code &middot; <b>PO pending (prices coming)</b></div>
+        <div class="sub">Zephyrhills, FL 33540 &middot; <b>WO FL16108</b> &middot; PO 1437975 &middot; American Homes 4 Rent &middot; open with the AMH app code</div>
         <details class="pcon" id="pContacts" hidden><summary>Progress contacts</summary><div class="pcon-list" id="pContactsList"></div></details>
         <div class="mode connecting" id="mode">Connecting…</div>
         <button class="whoami" id="whoami" type="button" hidden></button>
@@ -849,7 +849,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10v14l-2.5-1.5L10 17l-2.5-1.5L5 17zM8 7h4M8 10h4"/></svg>
     Receipts &amp; payout
   </button>
-  <div class="legal">Price pending (AMH PO not in yet) &middot; American Homes 4 Rent &middot; inspector Joshua Marley &middot; outside work removed &middot; 10 tasks</div>
+  <div class="legal">American Homes 4 Rent &middot; PO 1437975 &middot; inspector Joshua Marley &middot; outside work removed &middot; 10 tasks</div>
 </div>
 
 <script>
@@ -880,7 +880,7 @@ var ROOM_ORDER = ["Whole House","Living Room","Kitchen","Dining Room","Entrance"
 /* id, trade, name, rooms, note, qty, cost, photo# */
 var T = [
  [1, "paint", "Prep + patch holes with mesh (whole home)", [], "AMH: 'paint wall to wall, also paint all doors, baseboards and trim. 25 to prep. Texture patches.' Patch holes with mesh, texture the patches and prime them BEFORE the wall-to-wall paint.", 1, 0, 1],
- [2, "paint", "Paint full home wall to wall (SW Alabaster)", [], "Whole-home repaint, wall to wall, Sherwin-Williams Alabaster. Price and sq ft come with the PO.", 1, 0, 2],
+ [2, "paint", "Paint full home wall to wall (SW Alabaster, 1,529 sq ft)", [], "Whole-home repaint, wall to wall, Sherwin-Williams Alabaster. PO: 1,529 sq ft x .", 1, 0, 2],
  [3, "paint", "Paint all doors, baseboards and trim (SW Alabaster)", [], "Paint all doors, baseboards and trim to match the wall-to-wall repaint. Do task 8 (door stickers) first.", 1, 0, 3],
  [4, "paint", "Patch + paint ceiling crack", ["Living Room"], "Crack in the living room ceiling. Patch, texture to match and paint.", 1, 0, 4],
  [5, "window", "Replace missing window screen", ["Living Room"], "Screen is missing. Replace it. SUGGESTION: measure the window frame before buying.", 1, 0, 5],
@@ -2675,7 +2675,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261215-211005";          // stamped in at publish time
+  var CAM_BUILD = "20261215-215734";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){
