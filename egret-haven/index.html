@@ -922,7 +922,8 @@ var JOB = {
   cityLine: "Riverview FL 33578",
   turn: "WO 5168721",
   scopeTotal: 412.89,
-  sendTo: "floridasgreenthumb@gmail.com"
+  sendTo: "floridasgreenthumb@gmail.com",
+  contacts: [["MRS / Property Manager", "Christopher Vallia", "813-517-9179", ""], ["MRC / Construction PC", "Mia Thomas", "321-479-5438", ""], ["MRM / Senior PM", "Grant Strength", "727-276-7796", ""]]
 };
 /* Progress contacts: JOB.contacts = [[role, name, phone, email], ...] from the spec */
 (function(){
@@ -2699,7 +2700,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261212-230405";          // stamped in at publish time
+  var CAM_BUILD = "20261215-172925";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){

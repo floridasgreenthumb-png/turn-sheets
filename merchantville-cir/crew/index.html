@@ -899,7 +899,9 @@ var JOB = {
   cityLine: "Zephyrhills FL 33540",
   turn: "MERCHANTVILLE7653",
   scopeTotal: 0,
-  sendTo: "floridasgreenthumb@gmail.com"
+  sendTo: "floridasgreenthumb@gmail.com",
+  contacts: [["AMH inspector (field tech, turns)", "Joshua Marley", "833-736-8264", "jmarley@amh.com"]],
+  contactsLabel: "AMH contacts"
 };
 /* Progress contacts: JOB.contacts = [[role, name, phone, email], ...] from the spec */
 (function(){
@@ -913,7 +915,7 @@ var JOB = {
       + (tel ? '<a href="tel:' + tel + '">' + e(r[2]) + '</a>' : '')
       + (r[3] ? '<a href="mailto:' + e(r[3]) + '">' + e(r[3]) + '</a>' : '') + '</div>';
   }).join("");
-  box.querySelector("summary").textContent = "Progress contacts (" + c.length + ")";
+  box.querySelector("summary").textContent = (JOB.contactsLabel || "Progress contacts") + " (" + c.length + ")";
   box.hidden = false;
 })();
 /* the address up top opens Google Maps directions to the job */
@@ -2675,7 +2677,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261215-215734";          // stamped in at publish time
+  var CAM_BUILD = "20261215-222928";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){
