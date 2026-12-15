@@ -872,7 +872,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10v14l-2.5-1.5L10 17l-2.5-1.5L5 17zM8 7h4M8 10h4"/></svg>
     Receipts &amp; payout
   </button>
-  <div class="legal">Scope total $1,603.20 &middot; project pr-331289 &middot; PO 00335177 &middot; outside work removed &middot; 15 tasks</div>
+  <div class="legal">Scope total $1,909.55 &middot; project pr-331289 &middot; PO 00335177 &middot; outside work removed &middot; 15 tasks</div>
 </div>
 
 <script>
@@ -904,7 +904,7 @@ var ROOM_ORDER = ["Whole House","Living Room","Kitchen","Dining Room","Entrance"
 var T = [
  [1, "window", "Seal the window", ["Den-02"], "Inspector: 'Seal the window to prevent damage.' Caulk/seal around the window so water can't get in.", 1, 10.0, 1],
  [2, "window", "Replace window balancer", ["Bathroom-01"], "Faulty balancer, window won't stay up. Replace the balancer. SUGGESTION: check the size/type stamped on the old one before buying.", 1, 70.0, 2],
- [3, "window", "Rescreen lanai/patio screens (7)", ["Patio-01"], "Torn screens on the lanai. PO pays for 7 rescreens.", 1, 166.11, 3],
+ [3, "window", "Lanai screens: rescreen 2 + install 5 new screens", ["Patio-01"], "UPDATED 12/15 (revised PO, your change order approved): the lanai screens are oversized, so the 7 rescreens are replaced by: rescreen 2 existing screens (2 x $23.73) + supply and install 5 NEW screens to match existing (5 x $85). Due Thu 12/18.", 1, 472.46, 3],
  [4, "window", "Replace window balancer", ["Bathroom - Master-01"], "Faulty balancer, window won't open. Replace the balancer.", 1, 70.0, 4],
  [5, "window", "Rescreen window screen", ["Dining Room-01"], "Torn screen. Rescreen the existing frame.", 1, 23.73, 5],
  [6, "window", "Replace window balancer", ["Dining Room-01"], "Faulty balancer, window won't open. Replace the balancer.", 1, 70.0, 6],
@@ -926,7 +926,7 @@ var JOB = {
   zip: "33544",
   cityLine: "Wesley Chapel FL 33544",
   turn: "WO 5166211",
-  scopeTotal: 1603.2,
+  scopeTotal: 1909.55,
   sendTo: "floridasgreenthumb@gmail.com"
 };
 /* Progress contacts: JOB.contacts = [[role, name, phone, email], ...] from the spec */
@@ -2704,7 +2704,7 @@ if(camOn()){
    drops a "Update" bar at the top. One tap reloads to the latest — no
    reinstall, and checkmarks/photos are kept. */
 (function(){
-  var CAM_BUILD = "20261212-225956";          // stamped in at publish time
+  var CAM_BUILD = "20261215-161500";          // stamped in at publish time
   var GAP = 3 * 60 * 1000;              // don't hit the server more than every 3 min
   var last = 0, shown = false;
   function verUrl(){
